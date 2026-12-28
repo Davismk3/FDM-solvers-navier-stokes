@@ -9,14 +9,25 @@ This image shows two separate fluid domains. Fluid cannot pass between the centr
 <img src="assets/heat_transfer.gif" alt="gif" width="640">
 <img src="assets/heat_transfer.png" alt="png" width="640">
 
+## Validation
+
+`Couette_validation.py` and `Poiseuille_validation.py` each start from the analytical steady-state solution and check that the solver holds it. They print the error at three sample points and the global L2 norm.
+
+## How to Run
+
+```bash
+pip install numpy matplotlib
+python 2d_heat_transfer_flow.py
+```
+
 ## Contents
 
-[1d_advection_diffusion.py](#1d_advection_diffusionpy)  
-[2d_convection.py](#1d_advection_diffusionpy)  
-[2d_heat_transfer_flow.py](#1d_advection_diffusionpy)  
-[Couette_validation.py](#Couette_validationpy)  
-[Poiseuille_validation.py](#Poiseuille_validationpy)  
-[supporting_mathematics.py](#supporting_mathematicspy)  
+[1d_advection_diffusion.py](1d_advection_diffusion.py)  
+[2d_convection.py](2d_convection.py)  
+[2d_heat_transfer_flow.py](2d_heat_transfer_flow.py)  
+[Couette_validation.py](Couette_validation.py)  
+[Poiseuille_validation.py](Poiseuille_validation.py)  
+[supporting_mathematics.pdf](supporting_mathematics.pdf)  
 
 ## References
 
